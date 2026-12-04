@@ -40,9 +40,9 @@
    "repo": "docker.io/smartgic/hivemind-base"
   },
   "chatroom": {
-   "built": "2026-12-01T20:13:35Z",
-   "constraints_ref": "214897b7b35d0601675647092fb443def1d854e3",
-   "digest": "sha256:53680543e782ebb77748fd1a4101987cb89a3ed8b332de878a87a51fddb1b83a",
+   "built": "2026-12-04T07:44:41Z",
+   "constraints_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+   "digest": "sha256:b408b0fbc00a49161ccc88c4c146a0d8a75f2deac939a5d330561810c311afdb",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-chatroom",
    "packages": [
     "CacheControl",
@@ -125,9 +125,9 @@
    "repo": "docker.io/smartgic/hivemind-chatroom"
   },
   "cli": {
-   "built": "2026-12-01T20:13:35Z",
-   "constraints_ref": "214897b7b35d0601675647092fb443def1d854e3",
-   "digest": "sha256:e6eeeefb2f78b111eca350cfb095011079d98017920e5f1feece45cf166bfb60",
+   "built": "2026-12-04T07:44:41Z",
+   "constraints_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+   "digest": "sha256:eda8c5c4b16050ecc946336d6765b3b2cd9c2503c4eb8b2761f947587b878155",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-cli",
    "packages": [
     "CacheControl",
@@ -227,9 +227,9 @@
    "repo": "docker.io/smartgic/hivemind-cli"
   },
   "listener": {
-   "built": "2026-12-01T20:13:35Z",
-   "constraints_ref": "214897b7b35d0601675647092fb443def1d854e3",
-   "digest": "sha256:ce33e8574cf35efdfeb286a80b9e813a5c812d0982cc9b50fc9c835507e2cf67",
+   "built": "2026-12-04T07:44:41Z",
+   "constraints_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+   "digest": "sha256:c5a3d4a74c41cfef60d644d8296d0c45bd2ccd3fe105c34f3ae289064c0ee6ff",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-listener",
    "packages": [
     "CacheControl",
@@ -331,9 +331,9 @@
    "repo": "docker.io/smartgic/hivemind-listener"
   },
   "matrix-bot": {
-   "built": "2026-12-01T20:13:35Z",
-   "constraints_ref": "214897b7b35d0601675647092fb443def1d854e3",
-   "digest": "sha256:08400f302272a8c5090ee838f2032d82ebaf915f2cff4b975143504ab225ee49",
+   "built": "2026-12-04T07:44:41Z",
+   "constraints_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+   "digest": "sha256:5c9ba14212b8904960aac3edd39d73b27b7d8a0d814cb31c307b3cef240606f0",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-matrix-bot",
    "packages": [
     "CacheControl",
@@ -425,9 +425,9 @@
    "repo": "docker.io/smartgic/hivemind-matrix-bot"
   },
   "satellite": {
-   "built": "2026-12-03T06:29:20Z",
-   "constraints_ref": "1e2b53e567a7328493e5a026c400ef86033d64f0",
-   "digest": "sha256:f1d5cf70f40925cad1bcae4927e84a18017be908a96eb883a85b919a1089c0ce",
+   "built": "2026-12-04T07:44:41Z",
+   "constraints_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+   "digest": "sha256:52a53652530c89c75fcf0ebc874a73746973f6cf866a2edd772cf7a1284472c1",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-satellite",
    "packages": [
     "CacheControl",
@@ -605,9 +605,9 @@
    "repo": "docker.io/smartgic/hivemind-sound-base"
   },
   "webchat": {
-   "built": "2026-12-01T20:13:35Z",
-   "constraints_ref": "214897b7b35d0601675647092fb443def1d854e3",
-   "digest": "sha256:8fde510591e22cdd15eab1c56874f321ef4852985896d481cc458e0d0f22b8a7",
+   "built": "2026-12-04T07:44:41Z",
+   "constraints_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+   "digest": "sha256:2bfdcb97d62be57a2b2a6af7bbb4b1d60cf11c639b678638b14c8fc59641935c",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-webchat",
    "packages": [
     "CacheControl",
@@ -685,6 +685,6 @@
    "repo": "docker.io/smartgic/hivemind-webchat"
   }
  },
- "ovos_releases_ref": "1e2b53e567a7328493e5a026c400ef86033d64f0",
- "updated": "2026-12-03T06:29:20Z"
+ "ovos_releases_ref": "4b506401ccf1bc42cc9d1b61e77428130f6e99b8",
+ "updated": "2026-12-04T07:44:41Z"
 }
