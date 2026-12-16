@@ -425,9 +425,9 @@
    "repo": "docker.io/smartgic/hivemind-matrix-bot"
   },
   "satellite": {
-   "built": "2026-12-15T22:29:33Z",
-   "constraints_ref": "bb9c5960946852b08cfe53fcd47d541cb276fd60",
-   "digest": "sha256:7bc8678a7fccd05248f97aa28edb6ace549f2886fd18d211b18443ca83b0e2b3",
+   "built": "2026-12-16T02:06:35Z",
+   "constraints_ref": "aee1a5f4630bb4a32c40d7e7371d2e583ccb35d3",
+   "digest": "sha256:48e0c6324c069944c6385355c14788a590ffdbadeb40866ef37e40744989a7be",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-satellite",
    "packages": [
     "CacheControl",
@@ -685,6 +685,6 @@
    "repo": "docker.io/smartgic/hivemind-webchat"
   }
  },
- "ovos_releases_ref": "bb9c5960946852b08cfe53fcd47d541cb276fd60",
- "updated": "2026-12-15T22:29:33Z"
+ "ovos_releases_ref": "aee1a5f4630bb4a32c40d7e7371d2e583ccb35d3",
+ "updated": "2026-12-16T02:06:35Z"
 }
