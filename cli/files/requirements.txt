@@ -1,6 +1,8 @@
 hivemind-cli
 # admin console: the hub's own CLI (add-client, list-clients, ...) next to hivemind-cli
 hivemind-core
+# the cli reads the hub's server.json, so it needs every database backend the listener has
+hivemind-redis-database
 lxml>=5.1.0
 
 # hivemind-bus-client 0.4.4 imports BitStream, removed in bitstring 5.
