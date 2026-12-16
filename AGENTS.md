@@ -66,6 +66,13 @@ the wire protocol and specs live in the architecture docs.
   alpha channel). Bake's `contexts` wire the base images, so build through
   `docker buildx bake` / `scripts/bake.sh`, not `docker build`.
 
+- The hub's listener and cli both mount `HIVEMIND_CONFIG_FOLDER` at
+  `~/.config/hivemind-core` (`server.json`) and `HIVEMIND_SHARE_FOLDER` at
+  `~/.local/share/hivemind-core` (the client database). Without both mounts on
+  both services, paired clients are lost when a container is recreated and
+  `hivemind-core` commands run in the cli act on data the hub never reads. The cli image
+  installs the same database backends as the listener, for the same reason.
+
 ## Working agreement (org-wide law)
 
 - **Git identity is always** `JarbasAi <jarbasai@mailfence.com>`. Never set a
