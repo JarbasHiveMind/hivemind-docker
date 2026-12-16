@@ -125,9 +125,9 @@
    "repo": "docker.io/smartgic/hivemind-chatroom"
   },
   "cli": {
-   "built": "2026-12-15T22:29:33Z",
-   "constraints_ref": "bb9c5960946852b08cfe53fcd47d541cb276fd60",
-   "digest": "sha256:bfa403171ef71472ea35689badd218fbda3d5e17f5b5cc1489ccba5b5b3cce48",
+   "built": "2026-12-16T21:39:24Z",
+   "constraints_ref": "aee1a5f4630bb4a32c40d7e7371d2e583ccb35d3",
+   "digest": "sha256:3aad1b114766730bc8e037f4e56f2c719c13e4af79e05bea3af0650696a96a44",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-cli",
    "packages": [
     "CacheControl",
@@ -149,6 +149,7 @@
     "distlib",
     "distro",
     "filelock",
+    "hiredis",
     "hivemind-bus-client",
     "hivemind-cli",
     "hivemind-core",
@@ -156,6 +157,7 @@
     "hivemind-ovos-agent-plugin",
     "hivemind-plugin-manager",
     "hivemind-presence",
+    "hivemind-redis-database",
     "hivemind-sqlite-database",
     "hivemind-websocket-protocol",
     "idna",
@@ -199,6 +201,7 @@
     "python-dateutil",
     "pyyaml",
     "quebra-frases",
+    "redis",
     "regex",
     "requests",
     "resolvelib",
@@ -686,5 +689,5 @@
   }
  },
  "ovos_releases_ref": "aee1a5f4630bb4a32c40d7e7371d2e583ccb35d3",
- "updated": "2026-12-16T02:06:35Z"
+ "updated": "2026-12-16T21:39:24Z"
 }

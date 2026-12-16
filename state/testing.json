@@ -119,9 +119,9 @@
    "repo": "docker.io/smartgic/hivemind-chatroom"
   },
   "cli": {
-   "built": "2026-12-16T01:10:21Z",
-   "constraints_ref": "bb9c5960946852b08cfe53fcd47d541cb276fd60",
-   "digest": "sha256:51ebc44d12d45020b5aa350c99da76ccb6d00577c974fd1167912e0afe3824ed",
+   "built": "2026-12-16T21:39:27Z",
+   "constraints_ref": "aee1a5f4630bb4a32c40d7e7371d2e583ccb35d3",
+   "digest": "sha256:cf7023d6d3258b76b1576d15b57b4bd14eee742dd3c14e2eb6907e0aa40a0755",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-cli",
    "packages": [
     "CacheControl",
@@ -139,12 +139,14 @@
     "distlib",
     "distro",
     "filelock",
+    "hiredis",
     "hivemind-bus-client",
     "hivemind-cli",
     "hivemind-core",
     "hivemind-ggwave",
     "hivemind-plugin-manager",
     "hivemind-presence",
+    "hivemind-redis-database",
     "hivemind-websocket-protocol",
     "idna",
     "ifaddr",
@@ -181,6 +183,7 @@
     "pyproject-hooks",
     "python-dateutil",
     "pyyaml",
+    "redis",
     "requests",
     "resolvelib",
     "rich",
@@ -637,6 +640,6 @@
    "repo": "docker.io/smartgic/hivemind-webchat"
   }
  },
- "ovos_releases_ref": "bb9c5960946852b08cfe53fcd47d541cb276fd60",
- "updated": "2026-12-16T01:10:21Z"
+ "ovos_releases_ref": "aee1a5f4630bb4a32c40d7e7371d2e583ccb35d3",
+ "updated": "2026-12-16T21:39:27Z"
 }
