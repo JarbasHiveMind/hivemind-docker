@@ -125,9 +125,9 @@
    "repo": "docker.io/smartgic/hivemind-chatroom"
   },
   "cli": {
-   "built": "2026-12-23T05:12:33Z",
-   "constraints_ref": "f8e429c1a6430bff65ae509284a1bd30475310fe",
-   "digest": "sha256:b8d492d8b8526ccc2d49c263c7d4c82d37aa74342aa7ed686d18c363be1e7f79",
+   "built": "2026-12-23T13:21:17Z",
+   "constraints_ref": "82508be336e2c557fb24c41d0ac6f76d8e0209f5",
+   "digest": "sha256:ba3ff7abf1a16d1433137b9fb2e494af18d93909c5bd16dab3ab0ea3d6613d7b",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-cli",
    "packages": [
     "CacheControl",
@@ -230,9 +230,9 @@
    "repo": "docker.io/smartgic/hivemind-cli"
   },
   "listener": {
-   "built": "2026-12-23T05:12:33Z",
-   "constraints_ref": "f8e429c1a6430bff65ae509284a1bd30475310fe",
-   "digest": "sha256:ef79cd06877f47c5cd384c04099e2f413c09e20a41f39fecc72ec0a57b9204c2",
+   "built": "2026-12-23T13:21:17Z",
+   "constraints_ref": "82508be336e2c557fb24c41d0ac6f76d8e0209f5",
+   "digest": "sha256:d196d3d75a8013d045a85c70df8cba46e97e5c3d835c917d2a4cbd43887c1be9",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-listener",
    "packages": [
     "CacheControl",
@@ -428,9 +428,9 @@
    "repo": "docker.io/smartgic/hivemind-matrix-bot"
   },
   "satellite": {
-   "built": "2026-12-23T05:12:33Z",
-   "constraints_ref": "f8e429c1a6430bff65ae509284a1bd30475310fe",
-   "digest": "sha256:60ad1cc030d46143fe6014d8826e2345b821294a20d2e97a56a4f29a179d5678",
+   "built": "2026-12-23T13:21:17Z",
+   "constraints_ref": "82508be336e2c557fb24c41d0ac6f76d8e0209f5",
+   "digest": "sha256:649ff38a3d2dd02e31da204371bf0882265c6b1e44674948c6081703917db11c",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-satellite",
    "packages": [
     "CacheControl",
@@ -688,6 +688,6 @@
    "repo": "docker.io/smartgic/hivemind-webchat"
   }
  },
- "ovos_releases_ref": "f8e429c1a6430bff65ae509284a1bd30475310fe",
- "updated": "2026-12-23T05:12:33Z"
+ "ovos_releases_ref": "82508be336e2c557fb24c41d0ac6f76d8e0209f5",
+ "updated": "2026-12-23T13:21:17Z"
 }
