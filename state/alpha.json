@@ -125,9 +125,9 @@
    "repo": "docker.io/smartgic/hivemind-chatroom"
   },
   "cli": {
-   "built": "2026-12-25T05:02:07Z",
-   "constraints_ref": "3c0a6c9f45eb4940f0b8ef0804077e22b634a194",
-   "digest": "sha256:52636c19dcf70d35deb02fd4093b6dca7dcd910f4ce42100df1ea8dba83f3d5b",
+   "built": "2026-12-25T22:40:34Z",
+   "constraints_ref": "d01ea2cdac2bac4e93b0b9001475242ee02bd2dd",
+   "digest": "sha256:0240009b6a37e814ad2150eee98ba67fa7f3769341b017d3b6dbe65b551e4333",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-cli",
    "packages": [
     "CacheControl",
@@ -230,9 +230,9 @@
    "repo": "docker.io/smartgic/hivemind-cli"
   },
   "listener": {
-   "built": "2026-12-25T05:02:07Z",
-   "constraints_ref": "3c0a6c9f45eb4940f0b8ef0804077e22b634a194",
-   "digest": "sha256:8f7296139f7435b5afe2032b5c5e14428f78ab6990617b42f136b9b9cea0bc11",
+   "built": "2026-12-25T22:40:34Z",
+   "constraints_ref": "d01ea2cdac2bac4e93b0b9001475242ee02bd2dd",
+   "digest": "sha256:dc7cff3e6baf8eb65b27b43b2ddfe82a1cdb049faa658d0be39c99da5a65589e",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-listener",
    "packages": [
     "CacheControl",
@@ -290,6 +290,7 @@
     "pexpect",
     "pip",
     "platformdirs",
+    "pluggy",
     "poorman-handshake",
     "ptyprocess",
     "py-cpuinfo",
@@ -428,9 +429,9 @@
    "repo": "docker.io/smartgic/hivemind-matrix-bot"
   },
   "satellite": {
-   "built": "2026-12-25T13:16:07Z",
-   "constraints_ref": "293bf4c9bb98e6c296d72c5aa66b65146496e8b2",
-   "digest": "sha256:cc58a2ae213215fc5a7459c5fa0cdd2a6e91d20e8f6d73b0c210c590fa43a3d9",
+   "built": "2026-12-25T22:40:34Z",
+   "constraints_ref": "d01ea2cdac2bac4e93b0b9001475242ee02bd2dd",
+   "digest": "sha256:d06a1ce7f9408e74ded81295bf19e8956529637376aba749a4ba1b12b9c0756e",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-satellite",
    "packages": [
     "CacheControl",
@@ -688,6 +689,6 @@
    "repo": "docker.io/smartgic/hivemind-webchat"
   }
  },
- "ovos_releases_ref": "293bf4c9bb98e6c296d72c5aa66b65146496e8b2",
- "updated": "2026-12-25T13:16:07Z"
+ "ovos_releases_ref": "d01ea2cdac2bac4e93b0b9001475242ee02bd2dd",
+ "updated": "2026-12-25T22:40:34Z"
 }
