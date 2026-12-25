@@ -60,6 +60,20 @@ docker compose --profile hub run --rm --user root --entrypoint chown hub \
     -R hivemind:hivemind /creds /home/hivemind/.config /home/hivemind/.local/share
 ```
 
+## Mattermost database
+
+The `mattermost-db` service does not start, because PostgreSQL 18 images refuse a volume at `/var/lib/postgresql/data`.
+Before you start the `mattermost` profile, write this file as `selfhost/docker-compose.override.yml`:
+
+```yaml
+services:
+  mattermost-db:
+    volumes: !override
+      - mattermost-db-data:/var/lib/postgresql
+```
+
+Compose reads this file together with `docker-compose.yml`.
+
 ## Credentials of the bridges
 
 At start, the server service creates one client for each bridge name, for all seven bridges.

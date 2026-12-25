@@ -13,7 +13,8 @@ The satellite runs the wake word, speech-to-text and text-to-speech plugins, and
 
 ## Start
 
-1. On the server, [add a client](server.md#manage-clients) and allow `recognizer_loop:utterance`.
+1. On the server, [add a client](server.md#manage-clients) and allow `ovos.utterance.handle` and `recognizer_loop:utterance`.
+   With `ovos-dinkum-listener` `0.8.0a1` or later, the satellite sends the first type. Earlier releases send the second type.
 2. On the satellite, set the `VOICE_SAT_*` values and the folders in `compose/.env`.
 3. Make the folders, and make them writable for user ID 1000.
 4. Start the two containers:
@@ -47,8 +48,10 @@ docker exec -it hivemind_cli hivemind-client --app voice-sat set-identity \
 docker restart hivemind_satellite
 ```
 
-Older releases do not have `--app`.
-The satellite log prints the command that your image needs.
+A `hivemind-voice-sat` release before `2.2.6a1` reads only the shared identity.
+For such an image, use `--shared` in place of `--app voice-sat`.
+If `hivemind-client --help` does not list `--shared`, use neither option.
+When a credential is missing, the satellite log prints the command that your image needs.
 
 ## Audio
 

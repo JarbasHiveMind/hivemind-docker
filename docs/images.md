@@ -36,7 +36,9 @@ Each image is built for `linux/amd64` and `linux/arm64`.
 | `latest` | the same image as `stable` |
 
 The constraints files are in [ovos-releases](https://github.com/OpenVoiceOS/ovos-releases).
-A constraints file does not pin every package.
+A constraints file does not list every package, and it sets no version for a package that it does not list.
+`constraints-stable.txt` lists no HiveMind package.
+The webchat and Matrix bot images hold a prerelease on every channel, because their requirements files name one as the lowest version.
 The CI also adds a dated tag `<channel>-YYYYMMDD` at each publish.
 To go back to an earlier image, set `VERSION` to a dated tag.
 
