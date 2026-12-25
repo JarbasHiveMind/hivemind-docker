@@ -59,7 +59,8 @@ docker exec -it hivemind_cli hivemind-core delete-client 1
 ```
 
 `1` is a node ID that `list-clients` prints.
-A client starts with an empty list of allowed message types, and the server denies each message of it.
+Without `--allow`, a client starts with an empty list of allowed message types.
+The server then denies each message from that client.
 The output of `add-client` and `list-clients` holds passwords, so do not share it.
 
 ## Files
