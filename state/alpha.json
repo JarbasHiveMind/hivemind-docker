@@ -40,9 +40,9 @@
    "repo": "docker.io/smartgic/hivemind-base"
   },
   "chatroom": {
-   "built": "2026-12-29T10:40:55Z",
-   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
-   "digest": "sha256:1466958899f855f6fce6043f59a7edb94018b90acdfad22dd7f1580cba2e9273",
+   "built": "2027-01-02T01:49:13Z",
+   "constraints_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+   "digest": "sha256:bba8c87242f2974eba7ef43054652b9c28dd91f3c10eacd2ed7e47f812029962",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-chatroom",
    "packages": [
     "CacheControl",
@@ -102,6 +102,7 @@
     "pyproject-hooks",
     "python-dateutil",
     "pyyaml",
+    "rapidfuzz",
     "requests",
     "resolvelib",
     "rich",
@@ -125,9 +126,9 @@
    "repo": "docker.io/smartgic/hivemind-chatroom"
   },
   "cli": {
-   "built": "2026-12-29T10:40:55Z",
-   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
-   "digest": "sha256:09714c976a7ade6eec1ef62964cab27caf74283d37666677f72b722d27831575",
+   "built": "2027-01-02T01:49:13Z",
+   "constraints_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+   "digest": "sha256:5bceb3f4bf20ccefd55c5950ebb748fd0dc059c8b31053053129526bbff3d3bc",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-cli",
    "packages": [
     "CacheControl",
@@ -201,6 +202,7 @@
     "python-dateutil",
     "pyyaml",
     "quebra-frases",
+    "rapidfuzz",
     "redis",
     "regex",
     "requests",
@@ -230,9 +232,9 @@
    "repo": "docker.io/smartgic/hivemind-cli"
   },
   "listener": {
-   "built": "2026-12-29T10:40:55Z",
-   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
-   "digest": "sha256:be6dd3a0e73cb16e9ee7321ab8afea105f6680c3a90eb0d481b3603495ad536f",
+   "built": "2027-01-02T01:49:13Z",
+   "constraints_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+   "digest": "sha256:d26a3c8eda38adcb228c7620bb00da13390bc06079fedc75864316e5c6c20028",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-listener",
    "packages": [
     "CacheControl",
@@ -306,6 +308,7 @@
     "python-dateutil",
     "pyyaml",
     "quebra-frases",
+    "rapidfuzz",
     "redis",
     "regex",
     "requests",
@@ -335,9 +338,9 @@
    "repo": "docker.io/smartgic/hivemind-listener"
   },
   "matrix-bot": {
-   "built": "2026-12-29T10:40:55Z",
-   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
-   "digest": "sha256:92fd2e803241ec87287e928b34d4674a26e27145f9cd0fc3f4dac5bbf48eaa51",
+   "built": "2027-01-02T01:49:13Z",
+   "constraints_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+   "digest": "sha256:e762a87c16f7be5f639aa0c82cfdb8404cdcd8f471dd30efba6f5c9335744b76",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-matrix-bot",
    "packages": [
     "CacheControl",
@@ -403,6 +406,7 @@
     "python-matrixbot",
     "pyyaml",
     "quebra-frases",
+    "rapidfuzz",
     "regex",
     "requests",
     "resolvelib",
@@ -429,9 +433,9 @@
    "repo": "docker.io/smartgic/hivemind-matrix-bot"
   },
   "satellite": {
-   "built": "2026-12-29T10:40:55Z",
-   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
-   "digest": "sha256:7234d3a2f97ac89ce3af4b88baac64e515152fb414fa806aaea9714aa6ac8ce6",
+   "built": "2027-01-02T01:49:13Z",
+   "constraints_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+   "digest": "sha256:2fc0bb37be45e679fbb364d5dee748ac97fb1614b2d9992ae60f2c1c0695b573",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-satellite",
    "packages": [
     "CacheControl",
@@ -609,9 +613,9 @@
    "repo": "docker.io/smartgic/hivemind-sound-base"
   },
   "webchat": {
-   "built": "2026-12-29T10:40:55Z",
-   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
-   "digest": "sha256:63c5e1c9f8e452c7750e7fe440bddbe2f7bcbf4e944cf624ec2704e3fe15d726",
+   "built": "2027-01-02T01:49:13Z",
+   "constraints_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+   "digest": "sha256:62ead94765b7494787182b5c4133f5afe7273279ce116749008a0ac20e52faec",
    "mirror": "ghcr.io/jarbashivemind/hivemind-docker/hivemind-webchat",
    "packages": [
     "CacheControl",
@@ -666,6 +670,7 @@
     "pyproject-hooks",
     "python-dateutil",
     "pyyaml",
+    "rapidfuzz",
     "requests",
     "resolvelib",
     "rich",
@@ -689,6 +694,6 @@
    "repo": "docker.io/smartgic/hivemind-webchat"
   }
  },
- "ovos_releases_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
- "updated": "2026-12-29T10:40:55Z"
+ "ovos_releases_ref": "613ec73bfca9a8aa664f692a6ae1a25e8e509e57",
+ "updated": "2027-01-02T01:49:13Z"
 }
